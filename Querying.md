@@ -1,0 +1,1 @@
+User hits enter -> hits django server -> forward query to ranking -> get back ranked document ids -> pass to document data store -> get back documents -> process -> display results
