@@ -16,7 +16,7 @@ This wiki is maintained by the UI / Querying team developers for the RPI search 
 
 ### Workflows:
 
-[User Interface Explained & Usage Examples](Usage)
+[User Interface Explained](Usage)
 
 ### Miscellaneous
 
