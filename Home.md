@@ -1,4 +1,4 @@
-# Welcome to the Search-Engine wiki!
+# Welcome to the RPI Search Engine wiki!
 
 This wiki is maintained by the UI / Querying team developers for the RPI search engine project from the Large Scale Programming and Testing (LSPT) class, Fall 2019.
 
