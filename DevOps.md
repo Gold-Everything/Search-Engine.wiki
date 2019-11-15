@@ -17,7 +17,9 @@ We have a project we need to be able to share to other people and ensure it runs
 Relevant documentation I found helpful
 
 [Pipenv guide](https://realpython.com/pipenv-guide/)
+
 [Virtualenv documentation](https://docs.python-guide.org/dev/virtualenvs/)
+
 [Another Pipenv tutorial](https://pipenv-fork.readthedocs.io/en/latest/)
 
 ### Workflow for this tool
